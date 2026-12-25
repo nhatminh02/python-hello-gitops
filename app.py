@@ -10,7 +10,7 @@ ENVIRONMENT = os.getenv("ENVIRONMENT", "local")
 @app.get("/")
 def home():
     return {
-        "message": "Hello from Python on Kubernetes!",
+        "message": "Hello from Python v2!",
         "version": APP_VERSION,
         "environment": ENVIRONMENT,
     }
